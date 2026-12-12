@@ -1,0 +1,41 @@
+# Glossary —— ASD-STE100 Issue 8 关键术语表
+
+（按英文术语字母序；中文释义 + 出处章节/规则号）
+
+- **Active voice（主动语态）** — 主语执行动作的句式；程序文本只用主动，描述尽量主动（ch05, Rule 3.6）。
+- **Approved example（批准示例）** — 词典第 3 列，示范合规写法（措辞非强制）（ch12）。
+- **Approved form（批准词形）** — 词典明列的动词变位/形容词比较级形式，只能用这些（ch02, Rule 1.4）。
+- **Approved meaning（批准含义）** — 词典限定的词义，常窄于普通英语；未列义项不可用（ch02, Rule 1.3）。
+- **Approved word（批准词）** — 词典中大写列出的可用词（ch02/ch12）。
+- **Article（冠词）** — the/a/an；名词前该用就用，四种例外见 Rule 2.3（ch04）。
+- **CAUTION（注意）** — 标识"物品损坏风险"的安全指令等级词（ch09, Rule 7.1）。
+- **Connecting words and phrases（连接词与短语）** — and/but/then/thus、as a result/at the same time，衔接句子构成逻辑文本（ch06, Rule 4.4；ch08, Rule 6.2）。
+- **Controlled language（受控语言）** — 词汇与语法均受规范限定的写作语言；STE 即一种（ch01）。
+- **Demonstrative adjective（指示形容词）** — this/these/that/those；名词簇前的定位词（ch04, Rule 2.3）。
+- **Descriptive writing（描述性写作）** — 给信息不给指令的文本：系统描述、一般信息、note（ch08）。
+- **False friend（假朋友）** — 与母语词形似而义不同的英语词（如 disposition ≠ 指令）（ch11, GR-5）。
+- **General recommendations（GR，一般建议）** — Section 9 的 6 条建议（that/with/代词/this/false friends/拉丁缩写），非强制规则（ch11）。
+- **Help（词典提示）** — 词典中带符号的提示框（旧称 note），四类：用法建议/含义受限/语境受限/形式提醒（ch12）。
+- **Hyphen（连字符 -）** — 连接紧密相关词成"一个单元"；五类用法；连字符词算 1 词（ch04, Rule 2.2；ch10, Rules 8.2/8.7）。
+- **Imperative（祈使式）** — 命令式动词形式；程序指令与安全指令的命令部分必须用它（ch05/ch07, Rules 3.2/5.3）。
+- **Infinitive（不定式）** — (to) + 动词原形；六种允许结构之一（ch05, Rule 3.2）。
+- **Main noun / head（主词）** — 名词簇的核心，通常在末尾（ch04）。
+- **Nomenclature（命名/命名体系）** — 官方零件与公司文档中的法定名称；技术名称须与其一致（ch03, Rule 1.8）。
+- **Non-STE（非 STE 写法）** — 示例中的错误示范（列 4 / 对照行）(各章示例)。
+- **NOTE（注）** — 程序中只给信息的辅助文本；≤25 词、不得含祈使句；"删注测试"验合格（ch07, Rule 5.5）。
+- **Noun cluster（名词簇）** — 多词构成、充当单一成分的名词组；上限 3 词（冠词介词不计数）（ch04, Rule 2.1）。
+- **Part of speech（POS，词性）** — 八类：n/v/adj/adv/pron/art/prep/conj；批准词只能按给定词性用（ch02/ch12）。
+- **Passive voice（被动语态）** — 主语承受动作；程序禁用，描述尽量少用；"by whom/what"测试识别（ch05, Rule 3.6）。
+- **Past participle（过去分词）** — 限作形容词：名词前或 be/become 之后，表状态（ch05, Rule 3.3）。
+- **Phrasal verb（短语动词）** — 动词+介词合成新义（put out/give off）；STE 禁止（ch11, Rule 9.3）。
+- **Procedural writing（程序写作）** — 给操作指令的文本；20 词/句、一句一指令、祈使句、条件先行（ch07）。
+- **Safety instruction（安全指令）** — warning/caution 等安全文本；三段式：等级词→命令/条件→后果（ch09）。
+- **STEMG** — ASD Simplified Technical English Maintenance Group，维护规范（ch01）。
+- **Technical name（TN，技术名称）** — 可归入 20 类别的词典外名词（官方零件名、系统名、材料名等）（ch03, Rule 1.5）。
+- **Technical verb（TV，技术动词）** — 可归入 4 类别（制造/计算机/描述/操作）的词典外动词（ch03, Rule 1.12）。
+- **Topic sentence（主题句）** — 段落首句，给出主题并与上文连接；串联即成大纲（ch08, Rules 6.4–6.5）。
+- **Unapproved word（未批准词）** — 词典中小写列出的词；必须换批准替代或重构（ch02/ch12）。
+- **Vertical list（垂直列表）** — 复杂列举的竖排格式；冒号引导、每项独立成句、8 条标点规则（ch06, Rule 4.3；ch10, Rule 8.4）。
+- **WARNING（警告）** — 标识"人员伤害/死亡风险"的安全指令等级词；与损坏风险并存时用 warning（ch09, Rule 7.1）。
+- **Word-for-word replacement（逐词替换）** — 同词性批准替代直接换词；跨词性或变义时须重构（ch02, Rule 1.2；ch11, Rule 9.1）。
+- **Word count（词数计算）** — 冒号=句号；括号=1 词（内部另计）；数字/单位/缩写/字母数字标识/引用/标题各 1 词；连字符词 1 词（ch10, Rules 8.4–8.7）。
